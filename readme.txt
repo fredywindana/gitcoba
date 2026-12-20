@@ -1,2 +1,2 @@
 #Tambahan List
-1. create repo
+1. buat repo
